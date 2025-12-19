@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Explore India - Travel & Tourism</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<header>
+<h1>Explore India</h1>
+<p>Your Journey Begins Here</p>
+</header>
+
+
+<nav>
+<a href="#destinations">Destinations</a>
+<a href="#booking">Book Now</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<section id="destinations">
+<h2>Popular Destinations</h2>
+<div class="destinations">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="Taj Mahal">
+<div class="content">
+<h3>Taj Mahal, Agra</h3>
+<p>A symbol of love and one of the Seven Wonders of the World.</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Goa">
+<div class="content">
+<h3>Goa</h3>
+<p>Famous for beaches, nightlife, and Portuguese heritage.</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589187155475-5ae8d6f7f15f" alt="Kerala">
+<div class="content">
+<h3>Kerala</h3>
+<p>God's Own Country with backwaters and scenic beauty.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="booking">
+<h2>Book Your Trip</h2><div class="booking-form">
+<form id="travelForm">
+<label>Full Name</label>
+<input type="text" id="name" required />
+
+
+<label>Email</label>
+<input type="email" id="email" required />
+
+
+<label>Destination</label>
+<select id="destination" required>
+<option value="">Select</option>
+<option>Taj Mahal, Agra</option>
+<option>Goa</option>
+<option>Kerala</option>
+</select>
+
+
+<label>Travel Date</label>
+<input type="date" id="date" required />
+
+
+<button type="submit">Submit Booking</button>
+</form>
+<div id="message" class="success"></div>
+</div>
+</section><section id="contact">
+<h2>Contact Us</h2>
+<p class="contact-text">Email: travel@exploreindia.com | Phone: +91 98765 43210</p>
+</section>
+
+
+<footer>
+<p>© 2025 Explore India Travel & Tourism</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
